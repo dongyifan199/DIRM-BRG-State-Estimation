@@ -1,0 +1,9 @@
+Implicit partitions: A={t5}; BRG-1={t4,t5}; BRG-2={t5}
+MATLAB: 24.2.0.2712019 (R2024b)
+Computer: PCWIN64
+Repetitions: 5
+Date: 2026-12-10 13:25:00
+Time_two = median of paired BRG-1 + BRG-2 times.
+Offline construction only; graphs built independently.
+A-BRG time includes its underlying BRG.
+Additional two-BRG release tracking/synchronization costs excluded.
